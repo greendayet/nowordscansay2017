@@ -11,9 +11,15 @@
 <title>NOWORDSCANSAY</title>
 <script>
 $(document).ready(function(){
-  $('.bxslider').bxSlider();
+  $('.bxslider').bxSlider({
+    auto: true,
+    pause: 4000,         // 每 4 秒切換一次
+    autoHover: true,     // 滑鼠懸停時暫停
+    touchEnabled: false
+  });
 });
 </script>
+
 </head>
 
 <body>
